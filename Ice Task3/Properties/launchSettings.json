@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "Ice_Task3": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7239",
+      "launchBrowser": false
+    }
+  }
+}
